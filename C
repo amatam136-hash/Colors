@@ -1,0 +1,12 @@
+colors =["Green", "blue","red","white","purple"]
+for o in colors:
+	like = input (f"do you like {o} color? yes/no \n")
+	if like.lower() == "yes":
+		print (f"you like {o}")
+		
+	elif like.lower() == "no":
+		print (f"you don't like {o}")
+		
+	else:
+		print("write yes/no")
+	print ("_____________")
